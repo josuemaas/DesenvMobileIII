@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FridgeControl - Controle de Alimentos para Geladeira</title>
+    <meta name="description" content="Aplicativo para controle e organização de alimentos na geladeira, evitando desperdícios e facilitando o planejamento de refeições.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" sizes="192x192" href="icon-192x192.png">
+    <meta name="theme-color" content="#4CAF50">
+</head>
+<body>
+    <!-- Header com navegação -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="logo">
+                    <h1>🥬 FridgeControl</h1>
+                </div>
+                <ul class="nav-menu" id="nav-menu">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#features" class="nav-link">Funcionalidades</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#tips" class="nav-link">Dicas</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">Sobre</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">Contato</a>
+                    </li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main class="main">
+        <!-- Seção Hero -->
+        <section id="home" class="hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h2 class="hero-title">Mantenha sua Geladeira Organizada e Evite Desperdícios!</h2>
+                    <p class="hero-description">
+                        Ter um controle eficiente dos alimentos na sua geladeira é essencial para evitar o desperdício, 
+                        economizar dinheiro e garantir que você sempre tenha ingredientes frescos à mão.
+                    </p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary">Baixar App</button>
+                        <button class="btn btn-secondary">Saiba Mais</button>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="upload/search_images/k5nWsvICgi0v.jpg" alt="Geladeira organizada com alimentos" class="hero-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Por que usar -->
+        <section id="features" class="why-use">
+            <div class="container">
+                <h2 class="section-title">Por que usar um aplicativo de controle de alimentos?</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🗑️</div>
+                        <h3>Redução do Desperdício</h3>
+                        <p>Acompanhe a validade dos produtos e utilize-os antes que estraguem.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">💰</div>
+                        <h3>Economia</h3>
+                        <p>Compre apenas o que realmente precisa, evitando compras desnecessárias.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📋</div>
+                        <h3>Organização</h3>
+                        <p>Saiba exatamente o que você tem na geladeira, onde está e quando precisa ser consumido.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🍽️</div>
+                        <h3>Planejamento de Refeições</h3>
+                        <p>Facilite o planejamento das suas refeições com base nos ingredientes disponíveis.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Funcionalidades -->
+        <section class="app-features">
+            <div class="container">
+                <h2 class="section-title">Funcionalidades do Aplicativo</h2>
+                <div class="app-features-grid">
+                    <div class="app-feature">
+                        <div class="app-feature-content">
+                            <h3>📝 Cadastro de Alimentos</h3>
+                            <p>Adicione itens com nome, quantidade, data de validade e local de armazenamento.</p>
+                        </div>
+                    </div>
+                    <div class="app-feature">
+                        <div class="app-feature-content">
+                            <h3>⏰ Alertas de Vencimento</h3>
+                            <p>Receba notificações antes que seus alimentos expirem.</p>
+                        </div>
+                    </div>
+                    <div class="app-feature">
+                        <div class="app-feature-content">
+                            <h3>🛒 Lista de Compras Inteligente</h3>
+                            <p>Gere listas de compras com base nos itens que estão acabando ou vencendo.</p>
+                        </div>
+                    </div>
+                    <div class="app-feature">
+                        <div class="app-feature-content">
+                            <h3>📊 Histórico de Consumo</h3>
+                            <p>Acompanhe o que você consumiu e quando.</p>
+                        </div>
+                    </div>
+                    <div class="app-feature">
+                        <div class="app-feature-content">
+                            <h3>🍳 Receitas Sugeridas</h3>
+                            <p>Descubra receitas com os ingredientes que você já tem.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Sobre -->
+        <section id="about" class="about">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2 class="section-title">Sobre o FridgeControl</h2>
+                        <p>
+                            O FridgeControl nasceu da necessidade de reduzir o desperdício de alimentos e facilitar 
+                            a organização doméstica. Nossa missão é ajudar famílias a economizar dinheiro, tempo e 
+                            contribuir para um mundo mais sustentável.
+                        </p>
+                        <p>
+                            Com uma interface intuitiva e funcionalidades práticas, nosso aplicativo transforma 
+                            a gestão da sua geladeira em uma tarefa simples e eficiente.
+                        </p>
+                    </div>
+                    <div class="about-image">
+                        <img src="upload/search_images/DS0axNYemDkV.jpg" alt="Organização da geladeira" class="about-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>🥬 FridgeControl</h3>
+                    <p>Controle inteligente de alimentos para uma vida mais organizada e sustentável.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Úteis</h4>
+                    <ul>
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#features">Funcionalidades</a></li>
+                        <li><a href="#tips">Dicas</a></li>
+                        <li><a href="#about">Sobre</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <p>📧 josue@gmail.com</p>
+                    <p>📱 (47) 99995-1045</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Redes Sociais</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 FridgeControl. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

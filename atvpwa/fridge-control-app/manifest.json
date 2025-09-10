@@ -1,0 +1,64 @@
+{
+  "name": "FridgeControl - Controle de Alimentos para Geladeira",
+  "short_name": "FridgeControl",
+  "description": "Aplicativo para controle e organização de alimentos na geladeira, evitando desperdícios e facilitando o planejamento de refeições.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f9fa",
+  "theme_color": "#4CAF50",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "pt-BR",
+  "categories": ["productivity", "lifestyle", "food"],
+  "icons": [
+    {
+      "src": "icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "upload/search_images/k5nWsvICgi0v.jpg",
+      "sizes": "960x640",
+      "type": "image/jpeg",
+      "form_factor": "wide",
+      "label": "Geladeira organizada com alimentos"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Adicionar Alimento",
+      "short_name": "Adicionar",
+      "description": "Adicionar novo alimento à geladeira",
+      "url": "/#add-food",
+      "icons": [
+        {
+          "src": "icon-192x192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Ver Vencimentos",
+      "short_name": "Vencimentos",
+      "description": "Verificar alimentos próximos ao vencimento",
+      "url": "/#expiring",
+      "icons": [
+        {
+          "src": "icon-192x192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ],
+  "prefer_related_applications": false
+}
+
